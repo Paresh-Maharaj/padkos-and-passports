@@ -20,6 +20,28 @@ tripType: couple
 tags: []
 featured: false
 sponsored: false
+gallery:
+  - image: ../../assets/uploads/whatsapp-image-2026-12-06-at-14.38.35.jpeg
+    alt: "Tiger Kingdom "
+    caption: ""
+  - image: ../../assets/uploads/whatsapp-image-2026-12-06-at-14.38.36-1-.jpeg
+    caption: ""
+    alt: "Floating market "
+  - image: ../../assets/uploads/whatsapp-image-2026-12-06-at-14.38.36.jpeg
+    caption: ""
+    alt: "James Bond Island "
+  - image: ../../assets/uploads/whatsapp-image-2026-12-06-at-14.38.37.jpeg
+    caption: ""
+    alt: "Song Wat Road "
+  - image: ../../assets/uploads/whatsapp-image-2026-12-06-at-14.38.37-2-.jpeg
+    caption: ""
+    alt: Bangla Road in Phuket
+  - image: ../../assets/uploads/whatsapp-image-2026-12-06-at-14.38.37-1-.jpeg
+    caption: ""
+    alt: "Mango Sticky Rice "
+  - image: ../../assets/uploads/whatsapp-image-2026-12-06-at-14.38.36-2-.jpeg
+    caption: ""
+    alt: The rides at Asiatique Waterfront
 draft: false
 ---
 **Part 1: Island Bliss in Phuket(Days 1–5)**
