@@ -4,7 +4,7 @@ description: 48 hours in Doha is just about enough time to swap long-haul
   transit fatigue for warm Gulf air, futuristic architecture, and lively evening
   markets. Because the city is compact and easy to navigate via metro or
   ride-hailing apps, you can pack plenty of contrast into two days without
-  feeling rushed before the laid adventure of Bali
+  feeling rushed before the laid back adventure of Bali
 date: 2023-02-18
 cover: ../../assets/uploads/20230220_235605-2-.jpg
 coverAlt: Bali airport Welcome Board
